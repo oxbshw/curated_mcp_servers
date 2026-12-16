@@ -85,6 +85,7 @@ These sources are licensed under the MIT License or similar permissive licenses 
 | **All‑Images.ai** – [pipedream](https://mcp.pipedream.com/app/all_images_ai) | Generate personalized, royalty‑free visuals for projects. | Pipedream |
 
 | **BGPT MCP** – [github](https://github.com/connerlambden/bgpt-mcp) | Search scientific papers with full‑text experimental data via hosted MCP server. | awesome‑mcp‑servers |
+| **Health Vietnam MCP** – [github](https://github.com/healthvietnam/healthvietnam.com) | Zero-auth Remote MCP server (`https://healthvietnam.com/mcp`) with 5 read-only medical/nutrition tools, 37 stateless calculators, and 5 `SKILL.md` skills across 15 languages. | community |
 ## Finance & Crypto
 
 | Server | Description | Source |
