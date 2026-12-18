@@ -85,6 +85,7 @@ These sources are licensed under the MIT License or similar permissive licenses 
 | **All‑Images.ai** – [pipedream](https://mcp.pipedream.com/app/all_images_ai) | Generate personalized, royalty‑free visuals for projects. | Pipedream |
 
 | **BGPT MCP** – [github](https://github.com/connerlambden/bgpt-mcp) | Search scientific papers with full‑text experimental data via hosted MCP server. | awesome‑mcp‑servers |
+| **FineData MCP** – [github](https://github.com/quality-network/finedata-mcp) | Web scraping, JS rendering, anti-bot bypass, async/batch jobs, and Google SERP search (10 tools, Streamable HTTP & stdio) | GitHub |
 ## Finance & Crypto
 
 | Server | Description | Source |
